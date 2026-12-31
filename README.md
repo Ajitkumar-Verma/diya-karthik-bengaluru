@@ -1,7 +1,12 @@
-# Garden Vows
+# Diya & Karthik, Bengaluru
 
-Sage and ivory with a sunlit conservatory. A loose garden curtain rolls up to uncover the invitation.
+A sample wedding invitation website. Wipe the misted glass to find a rose garden.
 
-Open `index.html` in a modern browser. This project includes its own HTML, CSS, JavaScript, and artwork. Google Maps needs an internet connection.
+Live: https://ajitkumar-verma.github.io/diya-karthik-bengaluru/
 
-The sample invitation includes the Rohan and Kritika family details, scratch-to-reveal date, countdown, petal celebration, and three venue cards. To reuse it, update the invitation text and the map URLs in `index.html`. Update the ceremony timestamp and date announcement in `invitation.js`. Adjust the palette and animation in `styles.css`.
+To use it for another couple, change the names, dates, places and song in `config.js`. It is plain HTML, CSS and JavaScript with nothing to build. Open it through a web server or the live link to see the moving picture; opened straight from a folder it shows the same picture without movement.
+
+- `scene.js` and `script.js` bring the painting in `assets/scene.webp` to life.
+- `music.js` plays an original song in the browser. Put your own file in `music` in `config.js` to use that instead.
+
+The couple, families and venues are made up.
